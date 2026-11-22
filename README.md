@@ -1,4 +1,15 @@
+![prism-code: illustrative local UOR Foundation PNG, not approved project artwork](assets/readme-banner-PLACEHOLDER.png)
+
+*Illustrative Foundation placeholder pending brand review.*
+
 # dataflow-policy
+
+**This repository contains dataflow-policy, a model-driven Prism application for checking dataflow scripts against declared memory and privacy policies.** Its model exists, but its CLI and published Pages artifacts are not yet established in the README's development status.
+
+[Development status](#status) · [Capabilities](#what-it-does) · [Command line](#command-line) · [Repository layout](#repository-layout) · [Codespaces](#open-in-a-codespace) · [Toolchain](#toolchain)
+
+[![Status: development](https://img.shields.io/badge/status-development-718096)](#status) [![MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-718096)](LICENSE-MIT)
+
 
 dataflow-policy checks a Prism dataflow project script against its declared memory
 and PII-encryption policies, and emits the project's canonical form. It is a
